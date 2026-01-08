@@ -63,7 +63,7 @@ export const options: Record<Game, Record<Category, Track[]>> = {
       { name: "Game corner", youtubeId: "XqGEL64BiXU", },
       { name: "Team Rocket Hideout", youtubeId: "5kiKM2f2j_o", },
       { name: "Pok\u00e9mon Lab", youtubeId: "hM6GQOV84OE", },
-      { name: "Pok\u00e9mon Center", youtubeId: "", },
+      { name: "Pok\u00e9mon Center", youtubeId: "MjZIjHu0OfY", },
       { name: "Gym", youtubeId: "biLeC5D4S48", },
   ],
     "Game states": [
@@ -93,7 +93,6 @@ export const options: Record<Game, Record<Category, Track[]>> = {
       { name: "Indigo Plateau", youtubeId: "_a3hoWJDXSs", },
       { name: "Pallet Town", youtubeId: "eaK564p5ksc", },
       { name: "Viridian City", youtubeId: "2Hw597sv7ZM", },
-      { name: "Cerulean City", youtubeId: "", },
       { name: "Vermilion City", youtubeId: "B4u0FAJIvwg", },
       { name: "Lavender Town", youtubeId: "g76W944CXzo", },
       { name: "Celadon City", youtubeId: "zUfJaqFV0hk", },
