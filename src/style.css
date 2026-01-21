@@ -7,7 +7,7 @@
 /* Grid layout: first column for labels, rest for games */
 .grid {
   display: grid;
-  grid-template-columns: 6rem repeat(7, minmax(9rem, 1fr));
+  grid-template-columns: 6rem repeat(8, minmax(9rem, 1fr));
   /*grid-auto-rows: 5rem;*/
   gap: 0.0rem; /* consistent spacing using rems */
   max-width: 100%;

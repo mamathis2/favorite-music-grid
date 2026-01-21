@@ -3,10 +3,8 @@ export type Track = {
   youtubeId: string | null;
 };
 
-//export const categories: Category[] = ["Towns", "Routes", "Battles"];
 export const categories = ["Towns", "Special locations", "Routes", "Battles", "Activities", "Game states",] as const;
 export type Category = typeof categories[number];
-//export const games: Game[] = ["R/B/Y", "Johto", "Hoenn", "Sinnoh", "Unova", "Kalos", "Alola", "Galar", "Paldea"];
 export type Game = string;
 
 export const gameGradientMap: Record<
@@ -32,8 +30,6 @@ export const gameGradientMap: Record<
   "Legends: Z-A": { from: "#7d6608", to: "#d4ac0d" },    
   "Favorite": { from: "#7f8c8d", to: "#bdc3c7" }   
 };
-
-
 
 export const options: Record<Game, Record<Category, Track[]>> = {
   "Red/Blue": {
@@ -481,41 +477,124 @@ export const options: Record<Game, Record<Category, Track[]>> = {
    { "name": "The End", "youtubeId": "jd1bBtR4bUY" },
   ],
  },
- //"Black/White": {
- // "Towns": [
- //  { "name": "Nuvema Town", "youtubeId": "uP5NY2VyRZo" },
- //  { "name": "Accumula Town", "youtubeId": "whvtUUjbhLQ" },
- //  { "name": "Striaton City", "youtubeId": "-kyUkd2e618" },
- //  { "name": "Nacrene City", "youtubeId": "mhxL_v_Z1m8" },
- //  { "name": "Castelia City", "youtubeId": "M_pwLX0_aVU" },
- //  { "name": "Nimbasa City", "youtubeId": "sYAoD710Dxo" },
- //  { "name": "Lacunosa Town", "youtubeId": "4nUdqJSi-OI" }
- // ],
- // "Routes": [
- //  { "name": "Route 1", "youtubeId": "u0G12EBW4KY" },
- //  { "name": "Route 2 (Spring/Summer)", "youtubeId": "T4dDCK4f9nU" },
- //  { "name": "Route 4 (Spring)", "youtubeId": "zLnmhFrrJt4" },
- //  { "name": "Surf", "youtubeId": "6eqpmrlGUjE" },
- //  { "name": "Route 12 (Autumn/Winter)", "youtubeId": "eaQQ0DdtPH0" },
- //  { "name": "Route 4 (Winter)", "youtubeId": "DpbTfH20JYs" }
- // ],
- // "Battles": [
- //  { "name": "Battle! (Cheren/Bianca)", "youtubeId": "g1UfF0xABKY" },
- //  { "name": "Battle! (Wild Pok\u00e9mon)", "youtubeId": "qawuTLCSL-M" },
- //  { "name": "Battle! (Trainer Battle)", "youtubeId": "0doJgbIy4uI" },
- //  { "name": "Victory! (Trainer Battle)", "youtubeId": "i-uTpwMZB_8" },
- //  { "name": "Battle! (Team Plasma)", "youtubeId": "pF1n0GflZMg" },
- //  { "name": "Battle! (Gym Leader)", "youtubeId": "quYjN57Tycg" },
- //  { "name": "Battle! (N)", "youtubeId": "O0ajBL15Knk" },
- //  { "name": "A Tight Spot During Battle!", "youtubeId": "OQwY6_2Z1LA" },
- //  { "name": "Challenging a Battle Competition", "youtubeId": "3AO6_8PMbFQ" },
- //  { "name": "Battle! (Kyurem)", "youtubeId": "iVz37iBZeUY" },
- //  { "name": "Battle! (Champion)", "youtubeId": "_h5twQ0pgh0" }
- // ],
- // "Special locations": [],
- // "Game states": [],
- // "Activities": []
- //},
+ "Black/White": {
+  "Towns": [
+   { "name": "Nuvema Town", "youtubeId": "7zCe5nOuvNM" },
+   { "name": "Accumula Town", "youtubeId": "mnu4KReZ8E0" },
+   { "name": "Anville Town", "youtubeId": "NrEqQR_EAG0" },
+   { "name": "Lacunosa Town", "youtubeId": "R7rMxq2_boY" },
+   { "name": "Undella Town (Spring)", "youtubeId": "FZf9VutJSmo" },
+   { "name": "Undella Town (Summer)", "youtubeId": "plJG7gsUp4M" },
+   { "name": "Undella Town (Autumn)", "youtubeId": "zO1R__owHXI" },
+   { "name": "Undella Town (Winter)", "youtubeId": "EuJd8D5Dh6A" },
+   { "name": "Striaton City", "youtubeId": "gjQdrXMU0lE" },
+   { "name": "Nacrene City", "youtubeId": "TwJ_hThWm7Q" },
+   { "name": "Castelia City", "youtubeId": "7THTEofni6I" },
+   { "name": "Nimbasa City", "youtubeId": "gIu5dcOgrWE" },
+   { "name": "Black City", "youtubeId": "A3QaxoC2njk" },
+   { "name": "Opelucid City (White)", "youtubeId": "N4KD7Xrm8N4" },
+   { "name": "Opelucid City (Black)", "youtubeId": "UgRVaB5FTuw" },
+   { "name": "Icirrus City", "youtubeId": "a-lpSkhHrNQ" },
+   { "name": "Mistralton City", "youtubeId": "q3dffjin4MI" },
+   { "name": "Driftveil City", "youtubeId": "N8mWbJJkVFo" },
+  ],
+  "Routes": [
+   { "name": "Route 1", "youtubeId": "rWiOzKENAIQ" },
+   { "name": "Route 2 (Autumn)", "youtubeId": "JJvoINHCCUM" },
+   { "name": "Route 2 (Winter)", "youtubeId": "UUPHD36UIwk" },
+   { "name": "Route 2 (Spring)", "youtubeId": "BlN57XD_ph4" },
+   { "name": "Route 2 (Summer)", "youtubeId": "RdXjUPF8h_I" },
+   { "name": "Route 4 (Autumn)", "youtubeId": "XLEeZa6DV-w" },
+   { "name": "Route 4 (Winter)", "youtubeId": "g7fuW8hwZBo" },
+   { "name": "Route 4 (Spring)", "youtubeId": "szTmZ-FjJAE" },
+   { "name": "Route 4 (Summer)", "youtubeId": "Q3TPpEn2Pwk" },
+   { "name": "Route 6 (Autumn)", "youtubeId": "8puymu2BCBI" },
+   { "name": "Route 6 (Winter)", "youtubeId": "gowN_ALvJNg" },
+   { "name": "Route 6 (Spring)", "youtubeId": "dAAq62zwJiY" },
+   { "name": "Route 6 (Summer)", "youtubeId": "xJpfVCEthTA" },
+   { "name": "Route 8 (Autumn)", "youtubeId": "T8Ip8LJFASs" },
+   { "name": "Route 8 (Winter)", "youtubeId": "aSW0uBwyAYw" },
+   { "name": "Route 8 (Spring)", "youtubeId": "NfdAwCyaMUs" },
+   { "name": "Route 8 (Summer)", "youtubeId": "4NiWuDaxVik" },
+   { "name": "Route 10", "youtubeId": "bjAKSx2p_Wg" },
+   { "name": "Route 12 (Autumn/Winter)", "youtubeId": "" },
+  ],
+  "Battles": [
+   { "name": "A Tight Spot During Battle!", "youtubeId": "ouw0enV9l0M" },
+   { "name": "Battle! (Cheren/Bianca)", "youtubeId": "OIAJM75e-Ss" },
+   { "name": "Battle! (Wild Pok\u00e9mon)", "youtubeId": "rdq_eVAD8u4" },
+   { "name": "Battle! (Stronger Wild Pok\u00e9mon)", "youtubeId": "o04c7MHMalU" },
+   { "name": "Battle! (Trainer)", "youtubeId": "2MsynqXqQFc" },
+   { "name": "Battle! (Subway Trainer)", "youtubeId": "sCOdhpKP3ag" },
+   { "name": "Battle! (Team Plasma)", "youtubeId": "Fg7obS4xWtE" },
+   { "name": "Battle! (Gym Leader)", "youtubeId": "PDWvveifboo" },
+   { "name": "Gym Leader's Last Stand", "youtubeId": "hiitNq9B4uE" },
+   { "name": "Battle! (N)", "youtubeId": "VMgumlpDK-k" },
+   { "name": "Battle! (N Final)", "youtubeId": "aCjdGn2CXAQ" },
+   { "name": "Challenging a Battle Competition", "youtubeId": "" },
+   { "name": "Battle! (Cynthia)", "youtubeId": "_5QKZ_AZY4o" },
+   { "name": "Battle! (Legendary)", "youtubeId": "pZ_YWai76Ws" },
+   { "name": "Battle! (Kyurem)", "youtubeId": "pO7lwU68x8k" },
+   { "name": "Battle! (Zekrom)", "youtubeId": "8VWPSYbJ6tI" },
+   { "name": "Battle! (Reshiram)", "youtubeId": "3fEDc_4GhA" },
+   { "name": "Battle! (Ghetsis)", "youtubeId": "cneztcvUMcY" },
+   { "name": "Battle! (Elite Four)", "youtubeId": "c8iw3lRegg0" },
+   { "name": "Battle! (Champion)", "youtubeId": "" },
+   { "name": "Decisive Battle! (Champion)", "youtubeId": "AWT6wLIcWW4" },
+   { "name": "Battle! (Kanto's Champion)", "youtubeId": "zQtjCXTh4rc" },
+  ],
+  "Special locations": [
+      { name: "Pok\u00e9mon Center", youtubeId: "9ROpxwelLEY", },
+      { name: "Marvelous Bridge", youtubeId: "Qug9FlrVVK4", },
+      { name: "Professor Juniper's Laboratory", youtubeId: "cytCfyVyOGE", },
+      { name: "Village Bridge", youtubeId: "pjghYpfyz8c", },
+      { name: "Tubeline Bridge", youtubeId: "2P2il5wmiA", },
+      { name: "Sky Arrow Bridge", youtubeId: "FBkqTy43BLE", },
+      { name: "White Forest", youtubeId: "rQ_b14247ug", },
+      { name: "Victory Road", youtubeId: "pq7bNV0IEsU", },
+      { name: "Illusion Forest", youtubeId: "PiSUHmyPr7g", },
+      { name: "Dragonspiral Tower", youtubeId: "T43eDFOLVtQ", },
+      { name: "Twist Mountain", youtubeId: "hTM7J3rH14o", },
+      { name: "Relic Castle", youtubeId: "98KWBVg7Fbo", },
+      { name: "Chargestone Cave", youtubeId: "CBTS9hYIWek", },
+      { name: "Dreamyard", youtubeId: "FjhHufRVQBk", },
+      { name: "N's Room", youtubeId: "kJGUaD6Qd64", },
+      { name: "N's Castle", youtubeId: "o0BJB4-mOHw", },
+      { name: "N's Castle Room", youtubeId: "tPjrP_1jtFE", },
+      { name: "Pokemon League (1)", youtubeId: "DjvF-MAjvNo", },
+      { name: "Pokemon League (2)", youtubeId: "1JmKWtaAWfQ", },
+      { name: "United Nations", youtubeId: "iMZeGPI7Xqk", },
+      { name: "PokeTransfer Lab", youtubeId: "iMZeGPI7Xqk", },
+      { name: "Gear Station", youtubeId: "J4ZDN9voSx0", },
+      { name: "Battle Subway", youtubeId: "mVNVvsF-Jr0", },
+      { name: "Gate", youtubeId: "bntOjk8C9bU", },
+      { name: "Pokemon Gym (1)", youtubeId: "HClis4dT0cI", },
+      { name: "Pokemon Gym (2)", youtubeId: "mEU5igGeLfQ", },
+      { name: "Shopping Mall Nine", youtubeId: "SzLOsZIWSVc", },
+      { name: "Poke Transfer Lab", youtubeId: "F1BIifDqwoo", },
+      { name: "Royal Unova", youtubeId: "2pGxKOV_r2w", },
+      { name: "Musical Hall", youtubeId: "TKwOVRQ1VSE", },
+  ],
+  "Game states": [
+   { "name": "Opening", "youtubeId": "DmYIJyuhHbk" },
+   { "name": "Title", "youtubeId": "mBnXAo99Ugw" },
+   { "name": "Welcome", "youtubeId": "" },
+   { "name": "Hall of Fame", "youtubeId": "AxRHpdtslzU" },
+   { "name": "Ending", "youtubeId": "X3yYGioc7cY" },
+  ],
+  "Activities": [
+   { "name": "Bicycle", "youtubeId": "bq0N4UcTr-U" },
+   { "name": "Entralink", "youtubeId": "Cqj_4TcSRmw" },
+   { "name": "Entralink Mission!", "youtubeId": "QeYuTqORQtE" },
+   { "name": 'Musical: "Exciting Nimbasa"', "youtubeId": "Jn_DPGCqnb8" },
+   { "name": 'Musical: "A Sweet Soirée"', "youtubeId": "qNEHnjEHx8Q" },
+   { "name": 'Musical: "Forest Stroll"', "youtubeId": "B-h1twu7ZRE" },
+   { "name": 'Musical: "Stardom"', "youtubeId": "gE7vEo2Mm48" },
+   { "name": "Dress Up with Props", "youtubeId": "Y41J9u7nK58" },
+   { "name": "Ferris Wheel Ride", "youtubeId": "hKx4313gLeM" },
+   { "name": "Meloetta's Song", "youtubeId": "1NKNfre8KDY" },
+]
+ },
  //"Black 2/White 2": {
  // "Towns": [
  //  { "name": "Aspertia City", "youtubeId": "1HsoH-WNTtw" },
